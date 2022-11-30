@@ -25,7 +25,7 @@
 ### Step 1: Our Company is notified by Qumolo HR that of a new employee’s start date and role.
 ### Step 2: Confirm all necessary information is available for profile setup.
         
-  #### >Step 2.1.: Name
+ > #### Step 2.1.: Name
   #### >Step 2.2.: Contact details
   #### >Step 2.3.: Job title
   #### >Step 2.4.: Department
