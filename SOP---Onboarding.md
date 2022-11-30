@@ -2,9 +2,9 @@
 # Standard Operating Procedure
 # IT SOP #105
 
-### Version: 1.0
-### Approved by: Scott Vipond
-### Date: 30 Nov 22
+#### Version: 1.0
+#### Approved by: Scott Vipond
+#### Date: 30 Nov 22
 
 ## Purpose
 
