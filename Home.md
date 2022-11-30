@@ -12,5 +12,5 @@ https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/
 
 ## Standard Operating Procedures
 - [Onboarding](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Onboarding)
-- [Termination](./SOP-Termination.md)
+- [Termination](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Termination)
 - [Data Backup](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Data-Backup)
