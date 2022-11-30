@@ -26,20 +26,20 @@
 ### Step 2: Confirm all necessary information is available for profile setup.
         
  > #### Step 2.1.: Name
-  #### >Step 2.2.: Contact details
-  #### >Step 2.3.: Job title
-  #### >Step 2.4.: Department
-  #### >Step 2.5: Starting date
+ > #### Step 2.2.: Contact details
+ > #### Step 2.3.: Job title
+ > #### Step 2.4.: Department
+ > #### Step 2.5: Starting date
 
 ### Step 3: Import the necessary VM from Our Company’s repository based on the employee’s role.
 
-  #### >Step 3.1. : Sales representatives will receive VM with Windows 10 Pro, Outlook Desktop Client, and OneDrive.
-  #### >Step 3.2.: Software engineers will receive VM with Ubuntu and Mozilla Thunderbird client.
+ > #### Step 3.1. : Sales representatives will receive VM with Windows 10 Pro, Outlook Desktop Client, and OneDrive.
+ > #### Step 3.2.: Software engineers will receive VM with Ubuntu and Mozilla Thunderbird client.
 
 ### Step 4: Send out security policy and training information with due date
         
-  #### >Step 4.1.: If employee completes training as required move to Step 5.
-  #### >Step 4.2.: If employee does not complete training, email HR discussing missing requirements before proceeding to Step 5.
+ > #### Step 4.1.: If employee completes training as required move to Step 5.
+ > #### Step 4.2.: If employee does not complete training, email HR discussing missing requirements before proceeding to Step 5.
 
 ### Step 5: Send out invitation for with setup guidelines for Client accounts
     
