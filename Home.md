@@ -16,3 +16,4 @@ https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/
 - [Data Backup](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Data-Backup)
 - [Support Interaction](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Support-Interaction)
 - [Data Loss and Malware Threats](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/Data-Loss-and-Malware-Threats)
+- [Troubleshooting](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Troubleshooting-Methodology)
