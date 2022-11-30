@@ -36,8 +36,8 @@
 ### Step 4: Ensure there is no data need from the employee’s profile before deleting the VM
         
  > #### Step 4.1.: Contact department supervisor for confirmation, upon receipt proceed to Step 5.
-        Step 4.2.: If supervisor does not respond in 3-days, contact the department manager, upon receipt proceed to Step 5.
- >#### Step 4.3. : If no response from either supervisor or manager, confirmed with IT lead, document lack of response, and delete VM.
+ > #### Step 4.2.: If supervisor does not respond in 3-days, contact the department manager, upon receipt proceed to Step 5.
+ > #### Step 4.3. : If no response from either supervisor or manager, confirmed with IT lead, document lack of response, and delete VM.
 
 ### Step 5: Review any outstanding provision or account information for former employee and document completion of the process.
 
