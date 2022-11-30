@@ -11,5 +11,5 @@ https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/
 
 
 ## Standard Operating Procedures
-- [Onboarding](./SOP-Onboarding.md)
+- [Onboarding](./[SOP-Onboarding.m](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion.wiki.git)
 - [Termination](./SOP-Termination.md)
