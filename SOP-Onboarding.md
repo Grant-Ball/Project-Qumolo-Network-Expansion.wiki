@@ -8,11 +8,11 @@
 
 ## Purpose
 
-Outline the steps needed to onboard new employees for Qumolo.
+>Outline the steps needed to onboard new employees for Qumolo.
 
 ## Scope
 
-Our Company, after being notified by Qumolo HR will establish a virtual machine and provision the necessary accounts based on the role of the onboarding individual.
+  Our Company, after being notified by Qumolo HR will establish a virtual machine and provision the necessary accounts based on the role of the onboarding individual.
 
 ## Definitions/Acronyms
 
