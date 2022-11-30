@@ -6,4 +6,4 @@ Welcome to the Project-Qumolo-Network-Expansion wiki!
 
 
 ## Standard Operating Procedures
-[Onboarding](./SOP Onboarding)
+- [Onboarding](./SOP Onboarding.md)
