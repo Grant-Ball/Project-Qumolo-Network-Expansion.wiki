@@ -17,6 +17,7 @@ Our Company, after being notified by Qumolo HR will establish a virtual machine 
 ## Definitions/Acronyms
 
 HR - human resources
+
 VM - virtual machine
 
 ## Procedures
