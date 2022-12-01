@@ -20,3 +20,4 @@ Welcome to the Project-Qumolo-Network-Expansion wiki!
 - [Remote Offsite Engagement](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Remote-Offsite-Engagement) 
 - [Cloud Security](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-for-Cloud-Security) 
 - [Purchase Requests](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-for-technology-purchase-requests) 
+- [Data Disposal](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Data-Disposal)
