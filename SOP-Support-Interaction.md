@@ -33,3 +33,6 @@ SOP - Standard Operating Procedure
 
 ## Review Procedure
 	Our Company IT manager will review this SOP annually.
+
+### Change Log:
+>30 Nov 22 - Eric Santos
