@@ -37,3 +37,6 @@ List how often the SOP should be reviewed and who is responsible.
 
 
 https://www.nuclino.com/articles/standard-operating-procedure-template
+
+### Change Log:
+>30 Nov 22 - Cameron Griffin
