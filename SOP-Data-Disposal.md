@@ -1,5 +1,5 @@
 # Qumolo
-## Standard Operating Procedure
+## Standard Operating Procedure for Data Disposal
 
 Version Approved by: Grant Ball<br>
 Date: 12-01-2022 
