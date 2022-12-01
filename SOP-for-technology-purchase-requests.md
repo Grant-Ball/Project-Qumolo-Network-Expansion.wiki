@@ -15,9 +15,8 @@ The standard operating procedure will cover from start to finish how to submit p
 
 ## Definitions/Acronyms
 
-* PRs - Purchace Request
+* PRs - Purchase Request
 
-* TS - Tech Support 
 
 ### Step 1: Our Company is notified by Qumolo employee that an employee’s need new hardware or software.
 * Submit a request email to IT@qumolo.com
