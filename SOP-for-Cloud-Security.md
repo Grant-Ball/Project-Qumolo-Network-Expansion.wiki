@@ -19,11 +19,17 @@ Date: 12-01-2022
 ### Definitions/Acronyms
 
 > Cloud - cloud is the infastuture that runs the network and VMs
+
 > ACL - Access Control List
+
 > Cloud Computing - 
+
 > Cloud Migration -
+
 > Cloud Provisioning - 
+
 > CSP - Cloud Service Provider
+
 > Data Stream - 
 
 Procedures
