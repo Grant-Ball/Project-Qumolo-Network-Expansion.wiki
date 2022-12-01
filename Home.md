@@ -4,8 +4,6 @@ Welcome to the Project-Qumolo-Network-Expansion wiki!
 
 ## Service Level Agreement
 
-Due to formatting issues SLA available as Google Doc:
-
 * [SLA Agreement](https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/edit?usp=sharing)
 
 
