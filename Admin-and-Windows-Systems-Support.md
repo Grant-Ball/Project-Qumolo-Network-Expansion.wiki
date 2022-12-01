@@ -21,18 +21,25 @@ The documentation below will explain the steps to monitor and maintain and windo
 * Win10 - Windows version 10
 * Admin - System administrator 
 
-**Procedures**
+    ## Step 1: 
+    * Step 1.1. Setup Admin
+    * Step 1.2. Establish permissions 
+        * Step 1.2.1. Create Accounts for Users
 
+    ## Step 2: 
+    * Step 2.1. 
+    * Step 2.2. 
+        * Step 2.2.1. 
+    * Step 2.3. 
+        * Step 2.3.1 
 
-	Step 1: Administration.
-		Step 1.1.  
-		Step 1.2
-	Step 2: Windows systems support.
+    ## Step 3:  
+    * Step 3.1. 
+    * Step 3.2. 
+        * Step 3.2.1. 
 
-**Review Procedure**
-
-Our Company IT manager will review this SOP annually.
+##### Our Company IT manager will review this SOP annually.
 
 ### Change Log:
->11-30-2022 - Jose Cardozo
->12-01-2022 - Cameron Griffin
+* 11-30-2022 - Jose Cardozo
+* 12-01-2022 - Cameron Griffin
