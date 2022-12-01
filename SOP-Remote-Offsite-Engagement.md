@@ -33,3 +33,6 @@ If remote access is needed, use RDP for Windows users and SSH for Linux users is
 ## Review Procedure
 
 Our Company IT manager will review this SOP annually.
+
+### Change Log:
+>30 Nov 22 - Eric Santos
