@@ -1,11 +1,11 @@
-### Qumolo
-#### Standard Operating Procedure for Win 10 Admin
+## Qumolo
+### Standard Operating Procedure for Win 10 Admin
 
 Version
 Approved by: Jose Cardozo
 Date: 12-01-2022
 
-### Documented below is the steps to administor multiple Windows 10 Virtual Machines.
+#### Documented below is the steps to administor multiple Windows 10 Virtual Machines.
 Date: 11-30-2022
 
 ## Purpose
