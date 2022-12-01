@@ -1,24 +1,25 @@
-**Our Company**
-**Standard Operating Procedure**
-**IT SOP #105**
+### Qumolo
+#### Standard Operating Procedure for Win 10 Admin
 
-Version 1.0
+Version
 Approved by: Jose Cardozo
-Date: 30 Nov 22
+Date: 12-01-2022
 
-**Purpose**
+### Documented below is the steps to administor multiple Windows 10 Virtual Machines.
+Date: 11-30-2022
 
-The purpose of this standard operating procedure is to ensure customer satisfaction through the efficient and satisfactory resolution of concerns.
+## Purpose
+
 Outline the steps to administer and support Windows systems.
 
-**Scope**
+## Scope
 
-After being notified by Qumolo, our company will establish a virtual machine and ensure administration and Windows systems support.
+The documentation below will explain the steps to monitor and maintain and windows network of virtual machines. 
 
-**Definitions/Acronyms**
+## Definitions/Acronyms
 
-First term - definition
-Second term - definition
+* Win10 - Windows version 10
+* Admin - System administrator 
 
 **Procedures**
 
@@ -33,4 +34,5 @@ Second term - definition
 Our Company IT manager will review this SOP annually.
 
 ### Change Log:
->30 Nov 22 - Jose Cardozo
+>11-30-2022 - Jose Cardozo
+>12-01-2022 - Cameron Griffin
