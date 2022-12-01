@@ -6,7 +6,7 @@ Welcome to the Project-Qumolo-Network-Expansion wiki!
 
 Due to formatting issues SLA available as Google Doc:
 
-https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/edit?usp=sharing
+[SLA Agreement](https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/edit?usp=sharing)
 
 
 
@@ -20,3 +20,5 @@ https://docs.google.com/document/d/1VQbLdUTzTKj_ji2xKI-ohJhvIPesnM0Q_W7ywsxnXiE/
 - [Admin and Windows Systems Support](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/Admin-and-Windows-Systems-Support)
 - [Enhancing Network Security](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/Enhancing-Network-Security)
 - [Remote Offsite Engagement](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-Remote-Offsite-Engagement) 
+- [Cloud Security](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-for-Cloud-Security) 
+- [Purchase Requests](https://github.com/Grant-Ball/Project-Qumolo-Network-Expansion/wiki/SOP-for-technology-purchase-requests) 
