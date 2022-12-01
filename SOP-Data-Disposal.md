@@ -37,3 +37,6 @@ HD: HardDrive
 ## Review Procedure
 
 Data disposal is a necessary part of the business world to keep information and data safe and secret. A proper disposal plan will save a company from data leaks that may ruin reputation and even end in legal implications.
+
+### Change Log:
+>1 Dec 22 - Grant Ball
