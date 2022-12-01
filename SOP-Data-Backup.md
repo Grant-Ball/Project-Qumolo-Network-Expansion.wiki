@@ -36,5 +36,10 @@ Data backup can apply to any business big or small. Losing data would equate to 
 
 **Step 3.2:** For the warm site we will have to discuss what service to go with to have storage servers available. Servers are a big investment to setup for a individual company. Utilizing a service like AWS that specializes in servers takes a huge upfront expense and makes it a small monthly expense. It also will give the ability to expand your storage as needed.
 
+## Review Procedure
+
+Data backup and restoring is one of the most important aspects of protecting your company and making it run smoothly. With each level of convenience comes more cost.
+
+
 ### Change Log:
 >30 Nov 22 - Grant Ball
