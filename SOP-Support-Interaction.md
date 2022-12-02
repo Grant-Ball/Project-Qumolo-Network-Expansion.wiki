@@ -1,11 +1,11 @@
 # Qumolo
-## Standard Operating Procedure for Onboarding personal
+## Standard Operating Procedure for performing the support engagements/interactions
 
 Version
 Approved by: Scott Vipond<br>
 Date: 12-01-2022
 
-## Purpose perform the support engagements/interactions
+## Purpose 
 
 To lay out a standard in how support employees will interact personally with clients regarding troubleshooting and technical support
 
