@@ -29,14 +29,12 @@ The documentation below will explain the steps to monitor and maintain and windo
     ## Step 2: 
     * Step 2.1. Set up Outlook/Spark Desktop
     * Step 2.2. Set up Google account to these apps
-        * Step 2.2.1. 
-    * Step 2.3. 
-        * Step 2.3.1 
+     
 
     ## Step 3:  
     * Step 3.1. Enable Remote Desktop Connection
     * Step 3.2. Ensure the Remote Desktop Connection works.
-        * Step 3.2.1. 
+
 
 ##### Our Company IT manager will review this SOP annually.
 
