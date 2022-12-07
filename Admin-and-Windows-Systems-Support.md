@@ -41,3 +41,4 @@ The documentation below will explain the steps to monitor and maintain and windo
 ### Change Log:
 * 11-30-2022 - Jose Cardozo
 * 12-01-2022 - Cameron Griffin
+* 12-06-2022 - Cameron Griffin
